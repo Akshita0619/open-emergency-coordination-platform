@@ -1,0 +1,1 @@
+# open-emergency-coordination-platform
