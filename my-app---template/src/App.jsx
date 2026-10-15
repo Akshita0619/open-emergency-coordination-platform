@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 
-import Patients from "./pages/Patients";
-import Ambulances from "./pages/Ambulances";
-import Staff from "./pages/Staff";
-import Reports from "./pages/Reports";
+import Patients from "./pages/patients.jsx";
+import Ambulances from "./pages/Ambulances.jsx";
+import Staff from "./pages/Staff.jsx";
+import Reports from "./pages/Reports.jsx";
 
 import EmergencyAlert from "./components/EmergencyAlert";
 import LiveAmbulanceMap from "./components/LiveAmbulanceMap";
